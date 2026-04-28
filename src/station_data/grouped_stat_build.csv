@@ -1,0 +1,1535 @@
+sq_ft,Land_Use,stop
+150148.0,Civic & Institutional,PF_A01_1
+220401.0,Industrial & Storage,PF_A01_1
+32245541.0,Office,PF_A01_1
+982299.0,Unclassified,PF_A01_1
+1277111.0,Retail & Commercial,PF_A01_1
+44692.0,Healthcare,PF_A01_1
+108054.0,Education,PF_A01_1
+4450509.0,Non-Demand Generating,PF_A01_1
+953626.0,Food & Drink,PF_A01_1
+7712668.0,Leisure & Culture,PF_A01_1
+2575416.0,Residential (High Density),PF_A01_1
+4187035.0,Non-Demand Generating,PF_A02_C
+4913697.0,Leisure & Culture,PF_A02_C
+667474.0,Industrial & Storage,PF_A02_C
+927028.0,Civic & Institutional,PF_A02_C
+1061534.0,Food & Drink,PF_A02_C
+429140.0,Retail & Commercial,PF_A02_C
+1941523.0,Residential (High Density),PF_A02_C
+27960673.0,Office,PF_A02_C
+692175.0,Unclassified,PF_A02_C
+80432.0,Education,PF_A02_C
+82175.0,Healthcare,PF_A02_C
+2426937.0,Non-Demand Generating,PF_A03_1
+911984.0,Retail & Commercial,PF_A03_1
+514277.0,Industrial & Storage,PF_A03_1
+16450167.0,Office,PF_A03_1
+1248542.0,Residential (Low Density),PF_A03_1
+3688366.0,Unclassified,PF_A03_1
+1007959.0,Civic & Institutional,PF_A03_1
+10711682.0,Leisure & Culture,PF_A03_1
+516116.0,Healthcare,PF_A03_1
+1011395.0,Education,PF_A03_1
+11842741.0,Residential (High Density),PF_A03_1
+2965489.0,Food & Drink,PF_A03_1
+8521188.0,Leisure & Culture,PF_A04_C
+19703283.0,Residential (High Density),PF_A04_C
+243831.0,Civic & Institutional,PF_A04_C
+1346198.0,Unclassified,PF_A04_C
+479861.0,Education,PF_A04_C
+434315.0,Industrial & Storage,PF_A04_C
+63591.0,Healthcare,PF_A04_C
+1018130.0,Non-Demand Generating,PF_A04_C
+974799.0,Retail & Commercial,PF_A04_C
+548649.0,Residential (Low Density),PF_A04_C
+2354877.0,Office,PF_A04_C
+1245387.0,Food & Drink,PF_A04_C
+229273.0,Industrial & Storage,PF_A05_C
+32013.0,Residential (Low Density),PF_A05_C
+240171.0,Food & Drink,PF_A05_C
+541841.0,Retail & Commercial,PF_A05_C
+53770.0,Leisure & Culture,PF_A05_C
+327922.0,Civic & Institutional,PF_A05_C
+79678.0,Office,PF_A05_C
+13502.0,Healthcare,PF_A05_C
+1212290.0,Unclassified,PF_A05_C
+10274972.0,Residential (High Density),PF_A05_C
+418700.0,Non-Demand Generating,PF_A05_C
+2960884.0,Education,PF_A05_C
+574431.0,Unclassified,PF_A06_C
+3464261.0,Education,PF_A06_C
+237362.0,Leisure & Culture,PF_A06_C
+182410.0,Food & Drink,PF_A06_C
+5574390.0,Residential (High Density),PF_A06_C
+79565.0,Industrial & Storage,PF_A06_C
+1010851.0,Healthcare,PF_A06_C
+1104211.0,Office,PF_A06_C
+567300.0,Retail & Commercial,PF_A06_C
+3946.0,Civic & Institutional,PF_A06_C
+573067.0,Non-Demand Generating,PF_A06_C
+7897.0,Residential (Low Density),PF_A06_C
+803039.2965,Industrial & Storage,PF_A07_C
+137431578.53169996,Leisure & Culture,PF_A07_C
+168700.96289999998,Civic & Institutional,PF_A07_C
+1037542.9887,Food & Drink,PF_A07_C
+1387278.9442,Retail & Commercial,PF_A07_C
+7242075.6976,Education,PF_A07_C
+3338779.0,Non-Demand Generating,PF_A07_C
+2485399.0,Unclassified,PF_A07_C
+5031189.6394,Office,PF_A07_C
+12709122.875,Residential (High Density),PF_A07_C
+3036772.0438000006,Healthcare,PF_A07_C
+196492.0,Residential (Low Density),PF_A07_C
+37136808.4432,Healthcare,PF_A08_C
+997042.3578000001,Residential (Low Density),PF_A08_C
+3519366.4541999996,Education,PF_A08_C
+6639054.7963000005,Retail & Commercial,PF_A08_C
+7720133.392500001,Residential (High Density),PF_A08_C
+17715685.9894,Leisure & Culture,PF_A08_C
+1733639.4556,Civic & Institutional,PF_A08_C
+1225007.1672999999,Major POI,PF_A08_C
+6699653.586,Non-Demand Generating,PF_A08_C
+3323276.2539,Industrial & Storage,PF_A08_C
+1021116.4573,Unclassified,PF_A08_C
+13792710.4901,Office,PF_A08_C
+3230020.6001,Food & Drink,PF_A08_C
+3780292.4439,Industrial & Storage,PF_A09_C
+565137.0417000001,Non-Demand Generating,PF_A09_C
+5521019.588,Education,PF_A09_C
+1057972.9671,Residential (Low Density),PF_A09_C
+7825947.314499999,Retail & Commercial,PF_A09_C
+33335346.216199983,Office,PF_A09_C
+4888909.5605,Residential (High Density),PF_A09_C
+3497761.5967,Food & Drink,PF_A09_C
+19818890.9443,Leisure & Culture,PF_A09_C
+3440260.8428999996,Civic & Institutional,PF_A09_C
+291260.3701,Unclassified,PF_A09_C
+26630146.933599997,Healthcare,PF_A09_C
+307260326.1993996,Healthcare,PF_A10_C
+1534286.3059999999,Unclassified,PF_A10_C
+931045.0583,Non-Demand Generating,PF_A10_C
+9114343.0889,Education,PF_A10_C
+4154865.3999999994,Food & Drink,PF_A10_C
+3476621.297099999,Retail & Commercial,PF_A10_C
+779048.0264000001,Industrial & Storage,PF_A10_C
+2858159.8948,Residential (High Density),PF_A10_C
+5301866.584,Civic & Institutional,PF_A10_C
+2181078.2930999994,Office,PF_A10_C
+447444.5591,Residential (Low Density),PF_A10_C
+27421347.403100003,Leisure & Culture,PF_A10_C
+26385472.722699996,Major POI,PF_A10_C
+123042334.65019998,Retail & Commercial,PF_A11_C
+1443299.0593,Unclassified,PF_A11_C
+60382056.0798,Leisure & Culture,PF_A11_C
+5330380.1551,Education,PF_A11_C
+402742.08239999996,Non-Demand Generating,PF_A11_C
+26731080.023899995,Office,PF_A11_C
+4029282.9787,Civic & Institutional,PF_A11_C
+63537396.4897,Food & Drink,PF_A11_C
+376230.5967,Residential (Low Density),PF_A11_C
+9262529.700199999,Major POI,PF_A11_C
+40035873.96619998,Healthcare,PF_A11_C
+13367569.007100001,Industrial & Storage,PF_A11_C
+23923618.098100007,Residential (High Density),PF_A11_C
+9069780.5429,Major POI,PF_A12_C
+14761494.057100002,Retail & Commercial,PF_A12_C
+45367739.5395,Leisure & Culture,PF_A12_C
+4773638.955399999,Civic & Institutional,PF_A12_C
+30041980.3166,Healthcare,PF_A12_C
+1017005.5637,Residential (Low Density),PF_A12_C
+432999.4052999999,Unclassified,PF_A12_C
+6455283.052399999,Education,PF_A12_C
+1443438.99,Non-Demand Generating,PF_A12_C
+29318517.0698,Office,PF_A12_C
+5434187.206699999,Food & Drink,PF_A12_C
+6258475.9048,Industrial & Storage,PF_A12_C
+12380799.238499999,Residential (High Density),PF_A12_C
+5287432.1941,Civic & Institutional,PF_A13_C
+9881389.366799999,Major POI,PF_A13_C
+3337088.8614,Food & Drink,PF_A13_C
+51478125.708100006,Leisure & Culture,PF_A13_C
+9892745.2813,Education,PF_A13_C
+11162541.0365,Office,PF_A13_C
+403064.9994,Residential (Low Density),PF_A13_C
+776819.8991,Non-Demand Generating,PF_A13_C
+17311461.967100006,Healthcare,PF_A13_C
+4380207.646499999,Industrial & Storage,PF_A13_C
+7225687.6671,Residential (High Density),PF_A13_C
+242586.01429999998,Unclassified,PF_A13_C
+10253992.5292,Retail & Commercial,PF_A13_C
+11884615.740199998,Retail & Commercial,PF_A14_C
+92369955.7662,Leisure & Culture,PF_A14_C
+12547919.5499,Education,PF_A14_C
+995219.4300999999,Non-Demand Generating,PF_A14_C
+10056248.922299998,Industrial & Storage,PF_A14_C
+12346548.508700002,Residential (High Density),PF_A14_C
+7539067.8517,Civic & Institutional,PF_A14_C
+31131760.60819999,Office,PF_A14_C
+6548089.398200001,Food & Drink,PF_A14_C
+854158.5205999999,Residential (Low Density),PF_A14_C
+27034901.865299992,Healthcare,PF_A14_C
+401848.6787,Unclassified,PF_A14_C
+6696588.162599999,Major POI,PF_A14_C
+211070865.10159996,Major POI,PF_A15_C
+49538104.95550001,Unclassified,PF_A15_C
+7214913.003200001,Residential (Low Density),PF_A15_C
+151009982.26999995,Office,PF_A15_C
+45243438.02230001,Civic & Institutional,PF_A15_C
+81504401.49459998,Education,PF_A15_C
+151689065.95710003,Residential (High Density),PF_A15_C
+80542087.30680001,Industrial & Storage,PF_A15_C
+48080123.93659999,Food & Drink,PF_A15_C
+302864876.8704999,Healthcare,PF_A15_C
+193907568.218,Retail & Commercial,PF_A15_C
+14456681.936899997,Non-Demand Generating,PF_A15_C
+2788680459.5377007,Leisure & Culture,PF_A15_C
+3363145.0,Leisure & Culture,PF_B01_1
+5553032.0,Unclassified,PF_B01_1
+1653808.0,Food & Drink,PF_B01_1
+1664364.0,Industrial & Storage,PF_B01_1
+1268135.0,Retail & Commercial,PF_B01_1
+15462612.0,Office,PF_B01_1
+159444.0,Education,PF_B01_1
+719195.0,Civic & Institutional,PF_B01_1
+9998759.0,Non-Demand Generating,PF_B01_1
+13800.0,Residential (Low Density),PF_B01_1
+8236388.0,Residential (High Density),PF_B01_1
+2066.0,Healthcare,PF_B01_1
+1393720.0,Civic & Institutional,PF_B02_1
+1226.0,Healthcare,PF_B02_1
+9452513.0,Office,PF_B02_1
+1811324.0,Leisure & Culture,PF_B02_1
+2105996.0,Non-Demand Generating,PF_B02_1
+849208.0,Education,PF_B02_1
+42701.0,Retail & Commercial,PF_B02_1
+5862097.0,Residential (High Density),PF_B02_1
+6500.0,Residential (Low Density),PF_B02_1
+3023290.0,Unclassified,PF_B02_1
+306676.0,Food & Drink,PF_B02_1
+24159.0,Industrial & Storage,PF_B02_1
+920900.0,Retail & Commercial,PF_B03_C
+23852.0,Civic & Institutional,PF_B03_C
+999411.0,Residential (Low Density),PF_B03_C
+493768.0,Food & Drink,PF_B03_C
+12628571.0,Residential (High Density),PF_B03_C
+4918840.0,Leisure & Culture,PF_B03_C
+309333.0,Healthcare,PF_B03_C
+2043383.0,Unclassified,PF_B03_C
+18242871.0,Office,PF_B03_C
+494526.0,Industrial & Storage,PF_B03_C
+4086057.0,Non-Demand Generating,PF_B03_C
+1446170.0,Education,PF_B03_C
+5417663.0,Unclassified,PF_B04_C
+10992383.0,Residential (High Density),PF_B04_C
+2716906.0,Office,PF_B04_C
+2890977.0,Retail & Commercial,PF_B04_C
+215507.0,Healthcare,PF_B04_C
+3628029.0,Industrial & Storage,PF_B04_C
+720976.0,Residential (Low Density),PF_B04_C
+2115971.0,Non-Demand Generating,PF_B04_C
+1068791.0,Leisure & Culture,PF_B04_C
+1974669.0,Education,PF_B04_C
+1656866.0,Food & Drink,PF_B04_C
+1106471.0,Civic & Institutional,PF_B04_C
+873747.0,Office,PF_B05_C
+322444.0,Leisure & Culture,PF_B05_C
+1299190.0,Unclassified,PF_B05_C
+797189.0,Industrial & Storage,PF_B05_C
+1815162.0,Non-Demand Generating,PF_B05_C
+3489052.0,Education,PF_B05_C
+5251402.0,Residential (High Density),PF_B05_C
+602146.0,Food & Drink,PF_B05_C
+1056647.0,Healthcare,PF_B05_C
+725166.0,Retail & Commercial,PF_B05_C
+505889.0,Civic & Institutional,PF_B05_C
+161320.0,Residential (Low Density),PF_B05_C
+11730243.830199998,Residential (High Density),PF_B06_C
+285683.14249999996,Food & Drink,PF_B06_C
+361751.08520000003,Residential (Low Density),PF_B06_C
+1279746.0,Unclassified,PF_B06_C
+2295350.1668000002,Retail & Commercial,PF_B06_C
+2104727.6309,Industrial & Storage,PF_B06_C
+3147601.141,Education,PF_B06_C
+656744.1874,Civic & Institutional,PF_B06_C
+1083132.1268000002,Leisure & Culture,PF_B06_C
+1698610.6413999998,Healthcare,PF_B06_C
+185638.6199,Non-Demand Generating,PF_B06_C
+1926881.0831,Office,PF_B06_C
+6724166.5381000005,Leisure & Culture,PF_B07_C
+6680141.808200002,Retail & Commercial,PF_B07_C
+1326944.8239,Industrial & Storage,PF_B07_C
+2328735.2127,Unclassified,PF_B07_C
+2181346.6346,Food & Drink,PF_B07_C
+1444647.0662,Non-Demand Generating,PF_B07_C
+9124112.8524,Education,PF_B07_C
+4508976.0358,Office,PF_B07_C
+21108271.6985,Residential (High Density),PF_B07_C
+346177.55499999993,Residential (Low Density),PF_B07_C
+16238602.698300002,Healthcare,PF_B07_C
+2019953.2737000003,Civic & Institutional,PF_B07_C
+312694.9931,Unclassified,PF_B08_C
+6503559.1439,Civic & Institutional,PF_B08_C
+4991080.499299999,Industrial & Storage,PF_B08_C
+13885095.4779,Retail & Commercial,PF_B08_C
+43112548.235,Leisure & Culture,PF_B08_C
+10477128.2667,Residential (High Density),PF_B08_C
+6084479.3944,Education,PF_B08_C
+1204491.8477,Non-Demand Generating,PF_B08_C
+8609375.6262,Food & Drink,PF_B08_C
+28883737.001399994,Healthcare,PF_B08_C
+4984460.7008,Major POI,PF_B08_C
+455635.887,Residential (Low Density),PF_B08_C
+26059480.0559,Office,PF_B08_C
+1529582.4817,Industrial & Storage,PF_B09_C
+2689015.9701999994,Retail & Commercial,PF_B09_C
+113991509.33519992,Healthcare,PF_B09_C
+32880140.8852,Leisure & Culture,PF_B09_C
+2493801.8798,Civic & Institutional,PF_B09_C
+5047429.515799999,Office,PF_B09_C
+146593.5541,Unclassified,PF_B09_C
+3258372.4606999997,Education,PF_B09_C
+891541.5453,Food & Drink,PF_B09_C
+5543548.4306999985,Residential (High Density),PF_B09_C
+193954.71409999998,Residential (Low Density),PF_B09_C
+281895.7771,Non-Demand Generating,PF_B09_C
+518346.3683999999,Residential (Low Density),PF_B10_C
+20474369.3987,Office,PF_B10_C
+3253464.1223,Major POI,PF_B10_C
+12143842.743900001,Residential (High Density),PF_B10_C
+1172522.3909,Unclassified,PF_B10_C
+67665373.6675,Leisure & Culture,PF_B10_C
+5572169.640800001,Education,PF_B10_C
+1519593.5825,Non-Demand Generating,PF_B10_C
+8535665.060999999,Industrial & Storage,PF_B10_C
+3785491.4075999996,Civic & Institutional,PF_B10_C
+33989694.4611,Food & Drink,PF_B10_C
+30352292.789700016,Healthcare,PF_B10_C
+84297084.58569999,Retail & Commercial,PF_B10_C
+38798229.9803,Office,PF_B11_C
+46520725.4519,Retail & Commercial,PF_B11_C
+2698283.6881000004,Non-Demand Generating,PF_B11_C
+14035296.779699996,Industrial & Storage,PF_B11_C
+100199390.58430003,Healthcare,PF_B11_C
+52905666.4178,Residential (High Density),PF_B11_C
+17704871.7482,Civic & Institutional,PF_B11_C
+20721013.403300002,Food & Drink,PF_B11_C
+30968073.980899997,Education,PF_B11_C
+30155464.114299998,Major POI,PF_B11_C
+695563.218,Unclassified,PF_B11_C
+1037460052.1753999,Leisure & Culture,PF_B11_C
+1716260.7993999997,Residential (Low Density),PF_B11_C
+6115195.0,Retail & Commercial,PF_B35_C
+4388430.0,Non-Demand Generating,PF_B35_C
+3155807.0,Education,PF_B35_C
+5761947.0,Leisure & Culture,PF_B35_C
+2332951.0,Food & Drink,PF_B35_C
+1948683.0,Industrial & Storage,PF_B35_C
+431031.0,Civic & Institutional,PF_B35_C
+71305196.0,Residential (High Density),PF_B35_C
+8679459.0,Unclassified,PF_B35_C
+93573.0,Healthcare,PF_B35_C
+2620181.0,Residential (Low Density),PF_B35_C
+20721435.0,Office,PF_B35_C
+8611434.0,Residential (High Density),PF_C02_1
+359411.0,Industrial & Storage,PF_C02_1
+5829174.0,Non-Demand Generating,PF_C02_1
+595684.0,Civic & Institutional,PF_C02_1
+520058.0,Education,PF_C02_1
+12879723.0,Leisure & Culture,PF_C02_1
+1667519.0,Unclassified,PF_C02_1
+67434.0,Healthcare,PF_C02_1
+329104.0,Retail & Commercial,PF_C02_1
+16697.0,Residential (Low Density),PF_C02_1
+1379615.0,Food & Drink,PF_C02_1
+33738024.0,Office,PF_C02_1
+2384336.0,Unclassified,PF_C03_1
+10000.0,Civic & Institutional,PF_C03_1
+358163.0,Education,PF_C03_1
+1136.0,Residential (Low Density),PF_C03_1
+27642267.0,Office,PF_C03_1
+1258762.0,Leisure & Culture,PF_C03_1
+4186404.0,Non-Demand Generating,PF_C03_1
+444786.0,Residential (High Density),PF_C03_1
+167516.0,Retail & Commercial,PF_C03_1
+806657.0,Food & Drink,PF_C03_1
+171855.0,Industrial & Storage,PF_C03_1
+77579.0,Healthcare,PF_C03_1
+6180616.0,Unclassified,PF_C04_C
+10395207.0,Leisure & Culture,PF_C04_C
+2010414.0,Education,PF_C04_C
+31275928.0,Office,PF_C04_C
+628813.0,Industrial & Storage,PF_C04_C
+1814724.0,Retail & Commercial,PF_C04_C
+759138.0,Healthcare,PF_C04_C
+138751.0,Residential (Low Density),PF_C04_C
+617870.0,Civic & Institutional,PF_C04_C
+4657104.0,Non-Demand Generating,PF_C04_C
+14256889.0,Residential (High Density),PF_C04_C
+1714039.0,Food & Drink,PF_C04_C
+3619116.0516999997,Leisure & Culture,PF_C05_1
+1395025.9213999999,Industrial & Storage,PF_C05_1
+1821832.0846999998,Unclassified,PF_C05_1
+365705.23,Residential (Low Density),PF_C05_1
+12075231.805299997,Office,PF_C05_1
+5937225.321299999,Healthcare,PF_C05_1
+8101147.5622,Residential (High Density),PF_C05_1
+3287444.4794,Retail & Commercial,PF_C05_1
+2872588.1245999997,Food & Drink,PF_C05_1
+1822287.8649,Civic & Institutional,PF_C05_1
+2774079.3044000003,Education,PF_C05_1
+2134256.7295,Non-Demand Generating,PF_C05_1
+946028.4071,Leisure & Culture,PF_C06_1
+72107.3661,Civic & Institutional,PF_C06_1
+66520.902,Industrial & Storage,PF_C06_1
+58082.0044,Food & Drink,PF_C06_1
+1614.585,Residential (High Density),PF_C06_1
+13304.1804,Non-Demand Generating,PF_C06_1
+359643.4268,Healthcare,PF_C06_1
+13304.1804,Unclassified,PF_C06_1
+112192.12969999999,Office,PF_C06_1
+425130.99439999997,Retail & Commercial,PF_C06_1
+2407981.3051,Education,PF_C07_1
+1097498.0078999999,Non-Demand Generating,PF_C07_1
+1089252.8605,Unclassified,PF_C07_1
+193847.0751,Residential (Low Density),PF_C07_1
+7824687.9382,Office,PF_C07_1
+100530122.17569998,Retail & Commercial,PF_C07_1
+33393438.984500002,Residential (High Density),PF_C07_1
+13575602.902399998,Healthcare,PF_C07_1
+12958605.3905,Civic & Institutional,PF_C07_1
+8896309.530499998,Industrial & Storage,PF_C07_1
+42994245.769999996,Leisure & Culture,PF_C07_1
+27449258.1958,Major POI,PF_C07_1
+33543520.04219999,Food & Drink,PF_C07_1
+227312.0402,Industrial & Storage,PF_C08_1
+1433654.6049,Healthcare,PF_C08_1
+7104809.0701,Civic & Institutional,PF_C08_1
+14462343.7483,Food & Drink,PF_C08_1
+5689603.789799999,Retail & Commercial,PF_C08_1
+3362728.4711999996,Leisure & Culture,PF_C08_1
+4275367.2605,Office,PF_C08_1
+66284.0962,Residential (High Density),PF_C08_1
+1420168.0901,Non-Demand Generating,PF_C08_1
+4111.8098,Education,PF_C08_1
+13002328.3523,Major POI,PF_C08_1
+243802.335,Unclassified,PF_C09_1
+4693221.8585,Leisure & Culture,PF_C09_1
+1257729.4233,Industrial & Storage,PF_C09_1
+405336.1823,Education,PF_C09_1
+2216157.8432,Healthcare,PF_C09_1
+5764875.742500001,Office,PF_C09_1
+3794586.9031,Food & Drink,PF_C09_1
+234287.0474,Residential (Low Density),PF_C09_1
+1412740.3472,Major POI,PF_C09_1
+2923464.4760999996,Retail & Commercial,PF_C09_1
+3132241.0804999997,Civic & Institutional,PF_C09_1
+429673.3602,Non-Demand Generating,PF_C09_1
+2535619.6312999995,Residential (High Density),PF_C09_1
+2074451.0997,Healthcare,PF_C10_1
+339956.2537,Residential (High Density),PF_C10_1
+104646.63579999999,Residential (Low Density),PF_C10_1
+66531838.1224,Food & Drink,PF_C10_1
+35063145.9164,Unclassified,PF_C10_1
+5857768.199499999,Civic & Institutional,PF_C10_1
+8261540.8197,Office,PF_C10_1
+2189635.5936,Industrial & Storage,PF_C10_1
+1025692.0310000001,Education,PF_C10_1
+4422951.0934,Leisure & Culture,PF_C10_1
+7739071.8776,Non-Demand Generating,PF_C10_1
+14850145.537499998,Retail & Commercial,PF_C10_1
+32544823.872399997,Major POI,PF_C10_1
+890599.1442999999,Civic & Institutional,PF_C11_1
+1773978.0786999997,Education,PF_C11_1
+2614307.8781,Retail & Commercial,PF_C11_1
+16345067.231800001,Residential (High Density),PF_C11_1
+1951592.3095,Healthcare,PF_C11_1
+1242151.7397,Industrial & Storage,PF_C11_1
+5374727.423099999,Leisure & Culture,PF_C11_1
+17208106.9993,Major POI,PF_C11_1
+390045.8255,Unclassified,PF_C11_1
+239647.4696,Residential (Low Density),PF_C11_1
+1729938.7023999996,Office,PF_C11_1
+3181485.0705000004,Food & Drink,PF_C11_1
+650118.3771,Non-Demand Generating,PF_C11_1
+3587977.1168,Civic & Institutional,PF_C12_C
+8330774.2245000005,Retail & Commercial,PF_C12_C
+9770998.9889,Food & Drink,PF_C12_C
+22101895.6898,Office,PF_C12_C
+7817471.248599999,Healthcare,PF_C12_C
+434566.9614,Unclassified,PF_C12_C
+347146.5389,Residential (Low Density),PF_C12_C
+2851636.9713999997,Education,PF_C12_C
+9362128.0669,Major POI,PF_C12_C
+784882.0601999998,Non-Demand Generating,PF_C12_C
+11645000.562299998,Residential (High Density),PF_C12_C
+2972397.4635000005,Industrial & Storage,PF_C12_C
+15216042.790199997,Leisure & Culture,PF_C12_C
+9965229.3839,Food & Drink,PF_C13_C
+23166194.746799998,Leisure & Culture,PF_C13_C
+20730141.19049999,Office,PF_C13_C
+8444989.9674,Healthcare,PF_C13_C
+8758197.929599999,Retail & Commercial,PF_C13_C
+2780896.6206,Industrial & Storage,PF_C13_C
+212457.8582,Residential (Low Density),PF_C13_C
+2355485.7647999995,Non-Demand Generating,PF_C13_C
+4413618.7921,Civic & Institutional,PF_C13_C
+7339817.2988,Residential (High Density),PF_C13_C
+2438615.3645,Major POI,PF_C13_C
+6063229.5227,Education,PF_C13_C
+583360.3243999999,Unclassified,PF_C13_C
+3087291.0341,Education,PF_C14_1
+140468.895,Unclassified,PF_C14_1
+2720478.8499,Industrial & Storage,PF_C14_1
+665435.0619,Non-Demand Generating,PF_C14_1
+5048150.6970999995,Healthcare,PF_C14_1
+6828133.7845,Residential (High Density),PF_C14_1
+3137386.2247,Civic & Institutional,PF_C14_1
+3613602.6885000006,Retail & Commercial,PF_C14_1
+117606.3714,Residential (Low Density),PF_C14_1
+12028970.403099999,Leisure & Culture,PF_C14_1
+6651336.727000001,Office,PF_C14_1
+2401372.2705,Food & Drink,PF_C14_1
+351979.52999999997,Unclassified,PF_C15_C
+52940498.39819999,Major POI,PF_C15_C
+741535.8349,Non-Demand Generating,PF_C15_C
+708318.4395,Residential (Low Density),PF_C15_C
+9192413.655599998,Food & Drink,PF_C15_C
+25704828.270099994,Retail & Commercial,PF_C15_C
+34338692.39079999,Residential (High Density),PF_C15_C
+13759113.297500001,Education,PF_C15_C
+52828661.4772,Healthcare,PF_C15_C
+6030714.647099999,Industrial & Storage,PF_C15_C
+12843485.480000002,Civic & Institutional,PF_C15_C
+14031634.828899998,Office,PF_C15_C
+303690672.5146,Leisure & Culture,PF_C15_C
+49554.0,Industrial & Storage,PF_D01_C
+377758.0,Non-Demand Generating,PF_D01_C
+25158.0,Education,PF_D01_C
+157766.0,Food & Drink,PF_D01_C
+322.0,Civic & Institutional,PF_D01_C
+25169.0,Retail & Commercial,PF_D01_C
+3534787.0,Leisure & Culture,PF_D01_C
+10532375.0,Office,PF_D01_C
+401155.0,Unclassified,PF_D01_C
+28833.0,Education,PF_D02_1
+935220.0,Non-Demand Generating,PF_D02_1
+10899123.0,Office,PF_D02_1
+5266555.0,Residential (High Density),PF_D02_1
+44899.0,Industrial & Storage,PF_D02_1
+40863.0,Food & Drink,PF_D02_1
+62394.0,Unclassified,PF_D02_1
+9498.0,Retail & Commercial,PF_D02_1
+4646847.0,Leisure & Culture,PF_D02_1
+11717.0,Civic & Institutional,PF_D02_1
+384889.0,Education,PF_D03_C
+702221.0,Industrial & Storage,PF_D03_C
+15467515.0,Office,PF_D03_C
+3758846.0,Non-Demand Generating,PF_D03_C
+233149.0,Civic & Institutional,PF_D03_C
+2849337.0,Residential (High Density),PF_D03_C
+18818.0,Healthcare,PF_D03_C
+625968.0,Food & Drink,PF_D03_C
+695565.0,Unclassified,PF_D03_C
+8886757.0,Leisure & Culture,PF_D03_C
+821665.0,Retail & Commercial,PF_D03_C
+21491.0,Residential (Low Density),PF_D04_C
+1689101.0,Leisure & Culture,PF_D04_C
+92539.0,Education,PF_D04_C
+1298504.0,Non-Demand Generating,PF_D04_C
+98117.0,Unclassified,PF_D04_C
+11425443.0,Office,PF_D04_C
+25012.0,Civic & Institutional,PF_D04_C
+2344698.0,Residential (High Density),PF_D04_C
+68715.0,Food & Drink,PF_D04_C
+2478.0,Industrial & Storage,PF_D04_C
+88228.0,Retail & Commercial,PF_D04_C
+296225.0,Unclassified,PF_D05_C
+346098.0,Civic & Institutional,PF_D05_C
+516190.0,Residential (Low Density),PF_D05_C
+294250.0,Leisure & Culture,PF_D05_C
+645530.0,Office,PF_D05_C
+1340.0,Healthcare,PF_D05_C
+86934.0,Non-Demand Generating,PF_D05_C
+11390.0,Industrial & Storage,PF_D05_C
+115450.0,Education,PF_D05_C
+791697.0,Residential (High Density),PF_D05_C
+53703.0,Retail & Commercial,PF_D05_C
+150180.0,Food & Drink,PF_D05_C
+569537.0,Unclassified,PF_D06_C
+248541.0,Education,PF_D06_C
+139417.0,Non-Demand Generating,PF_D06_C
+104222.0,Industrial & Storage,PF_D06_C
+771138.0,Healthcare,PF_D06_C
+445809.0,Food & Drink,PF_D06_C
+1551356.0,Office,PF_D06_C
+394905.0,Retail & Commercial,PF_D06_C
+161655.0,Leisure & Culture,PF_D06_C
+89298.0,Civic & Institutional,PF_D06_C
+2138958.0,Residential (Low Density),PF_D06_C
+3309955.0,Residential (High Density),PF_D06_C
+1260686.0,Unclassified,PF_D07_C
+679494.0,Residential (Low Density),PF_D07_C
+36756.0,Leisure & Culture,PF_D07_C
+276341.0,Industrial & Storage,PF_D07_C
+44560.0,Civic & Institutional,PF_D07_C
+986790.0,Retail & Commercial,PF_D07_C
+9613.0,Healthcare,PF_D07_C
+1299272.0,Office,PF_D07_C
+7454084.0,Residential (High Density),PF_D07_C
+761687.0,Non-Demand Generating,PF_D07_C
+1918379.0,Education,PF_D07_C
+170215.0,Food & Drink,PF_D07_C
+127241.0,Healthcare,PF_D08_C
+1911882.0,Office,PF_D08_C
+1220974.0,Residential (Low Density),PF_D08_C
+3980268.0,Unclassified,PF_D08_C
+249232.0,Civic & Institutional,PF_D08_C
+106613.0,Leisure & Culture,PF_D08_C
+167577.0,Industrial & Storage,PF_D08_C
+13083119.0,Residential (High Density),PF_D08_C
+233421.0,Food & Drink,PF_D08_C
+1208348.0,Retail & Commercial,PF_D08_C
+119166.0,Non-Demand Generating,PF_D08_C
+4705690.0,Education,PF_D08_C
+441242.0,Education,PF_D09_C
+196843.0,Non-Demand Generating,PF_D09_C
+2680.0,Leisure & Culture,PF_D09_C
+1070521.0,Unclassified,PF_D09_C
+2566489.0,Office,PF_D09_C
+154450.0,Residential (Low Density),PF_D09_C
+198966.0,Food & Drink,PF_D09_C
+165821.0,Civic & Institutional,PF_D09_C
+785187.0,Retail & Commercial,PF_D09_C
+676014.0,Industrial & Storage,PF_D09_C
+172496.0,Healthcare,PF_D09_C
+6072007.0,Residential (High Density),PF_D09_C
+693887.219,Healthcare,PF_D10_C
+48121016.1012,Leisure & Culture,PF_D10_C
+1392084.4584,Education,PF_D10_C
+640060.1788,Office,PF_D10_C
+340248.143,Residential (Low Density),PF_D10_C
+865757.0,Unclassified,PF_D10_C
+128172.64579999998,Food & Drink,PF_D10_C
+415118.4028,Civic & Institutional,PF_D10_C
+21293.697,Non-Demand Generating,PF_D10_C
+4458489.6912,Residential (High Density),PF_D10_C
+1427427.1766,Retail & Commercial,PF_D10_C
+1324805.4801,Industrial & Storage,PF_D10_C
+4415201.0854,Retail & Commercial,PF_D11_1
+22301681.354400005,Healthcare,PF_D11_1
+1166419.2596,Unclassified,PF_D11_1
+2347154.5062,Residential (High Density),PF_D11_1
+171307.4685,Residential (Low Density),PF_D11_1
+7667147.497799999,Industrial & Storage,PF_D11_1
+978395.4543999999,Office,PF_D11_1
+1094860.8523999997,Education,PF_D11_1
+1284348.548,Non-Demand Generating,PF_D11_1
+1001462.4920999999,Civic & Institutional,PF_D11_1
+1075453.5407,Food & Drink,PF_D11_1
+3684515.2616999997,Leisure & Culture,PF_D11_1
+1827645.6365999999,Civic & Institutional,PF_D12_C
+1076088.6108,Food & Drink,PF_D12_C
+5743218.7757,Major POI,PF_D12_C
+541994.6566999999,Non-Demand Generating,PF_D12_C
+2431877.1630999995,Industrial & Storage,PF_D12_C
+8847032.3963,Residential (High Density),PF_D12_C
+671226.0401,Unclassified,PF_D12_C
+7869142.845199999,Retail & Commercial,PF_D12_C
+52291.0262,Residential (Low Density),PF_D12_C
+1067046.9348,Healthcare,PF_D12_C
+3499376.1817,Education,PF_D12_C
+2751737.2155,Office,PF_D12_C
+7814720.5668,Leisure & Culture,PF_D12_C
+70162210.9671,Healthcare,PF_D13_C
+6554580.0298999995,Food & Drink,PF_D13_C
+28947367.0339,Residential (High Density),PF_D13_C
+38585556.8441,Education,PF_D13_C
+4298595.7567,Non-Demand Generating,PF_D13_C
+22506529.1353,Industrial & Storage,PF_D13_C
+3463101.8387,Unclassified,PF_D13_C
+36502580.73559999,Retail & Commercial,PF_D13_C
+38844094.95819999,Major POI,PF_D13_C
+300721041.67140007,Leisure & Culture,PF_D13_C
+21538843.7614,Civic & Institutional,PF_D13_C
+32853717.453799985,Office,PF_D13_C
+1629686.7517,Residential (Low Density),PF_D13_C
+11376099.0,Leisure & Culture,PF_E01_C
+310066.0,Industrial & Storage,PF_E01_C
+1939377.0,Retail & Commercial,PF_E01_C
+478511.0,Healthcare,PF_E01_C
+9369392.0,Civic & Institutional,PF_E01_C
+15107124.0,Residential (High Density),PF_E01_C
+2588539.0,Non-Demand Generating,PF_E01_C
+1929481.0,Education,PF_E01_C
+659885.0,Food & Drink,PF_E01_C
+881569.0,Residential (Low Density),PF_E01_C
+4326688.0,Office,PF_E01_C
+7226014.0,Unclassified,PF_E01_C
+1077831.0,Retail & Commercial,PF_E02_C
+107765.0,Leisure & Culture,PF_E02_C
+850870.0,Office,PF_E02_C
+668321.0,Education,PF_E02_C
+6545010.0,Residential (High Density),PF_E02_C
+457849.0,Non-Demand Generating,PF_E02_C
+607696.0,Unclassified,PF_E02_C
+2441768.0,Residential (Low Density),PF_E02_C
+85292.0,Healthcare,PF_E02_C
+157887.0,Civic & Institutional,PF_E02_C
+443527.0,Food & Drink,PF_E02_C
+116020.0,Industrial & Storage,PF_E02_C
+137741.0,Healthcare,PF_E03_C
+599005.0,Leisure & Culture,PF_E03_C
+1374566.0,Residential (Low Density),PF_E03_C
+20682565.0,Residential (High Density),PF_E03_C
+3327492.0,Education,PF_E03_C
+386075.0,Non-Demand Generating,PF_E03_C
+298692.0,Civic & Institutional,PF_E03_C
+1209292.0,Office,PF_E03_C
+1263089.0,Retail & Commercial,PF_E03_C
+645619.0,Industrial & Storage,PF_E03_C
+2085227.0,Food & Drink,PF_E03_C
+3591913.0,Unclassified,PF_E03_C
+804230.0,Food & Drink,PF_E04_C
+294275.0,Civic & Institutional,PF_E04_C
+1408228.0,Retail & Commercial,PF_E04_C
+192124.0,Industrial & Storage,PF_E04_C
+88466.0,Healthcare,PF_E04_C
+108825.0,Leisure & Culture,PF_E04_C
+729516.0,Office,PF_E04_C
+2703216.0,Residential (Low Density),PF_E04_C
+3236225.0,Unclassified,PF_E04_C
+25905081.0,Residential (High Density),PF_E04_C
+485927.0,Non-Demand Generating,PF_E04_C
+2488692.0,Education,PF_E04_C
+282887.0,Civic & Institutional,PF_E05_C
+77517.0,Leisure & Culture,PF_E05_C
+597384.0,Industrial & Storage,PF_E05_C
+815635.0,Office,PF_E05_C
+2023564.0,Residential (Low Density),PF_E05_C
+1325802.0,Unclassified,PF_E05_C
+708026.0,Food & Drink,PF_E05_C
+1273781.0,Retail & Commercial,PF_E05_C
+543562.0,Healthcare,PF_E05_C
+9895818.0,Residential (High Density),PF_E05_C
+4968501.0,Education,PF_E05_C
+34181.0,Non-Demand Generating,PF_E05_C
+690475.2999,Food & Drink,PF_E07_1
+3971952.3619000004,Healthcare,PF_E07_1
+4132261.21,Major POI,PF_E07_1
+9139572.726299997,Leisure & Culture,PF_E07_1
+1255535.3005000001,Office,PF_E07_1
+169351.1004,Non-Demand Generating,PF_E07_1
+927971.3293999999,Education,PF_E07_1
+392500.29480000003,Unclassified,PF_E07_1
+3644339.7606999995,Retail & Commercial,PF_E07_1
+1251384.6095999999,Civic & Institutional,PF_E07_1
+140828.1312,Residential (Low Density),PF_E07_1
+3344250.8043,Residential (High Density),PF_E07_1
+1559662.9940000002,Industrial & Storage,PF_E07_1
+228905.09740000003,Residential (Low Density),PF_E08_1
+10909707.7894,Office,PF_E08_1
+43930629.7227,Retail & Commercial,PF_E08_1
+14732485.346599998,Healthcare,PF_E08_1
+3801002.1875,Education,PF_E08_1
+29869058.2631,Major POI,PF_E08_1
+1932432.2030999998,Non-Demand Generating,PF_E08_1
+11111154.177899998,Industrial & Storage,PF_E08_1
+263478.74419999996,Unclassified,PF_E08_1
+16910173.0112,Food & Drink,PF_E08_1
+7840640.038,Residential (High Density),PF_E08_1
+2681438.1846,Civic & Institutional,PF_E08_1
+29601317.014499996,Leisure & Culture,PF_E08_1
+1004336.4534,Unclassified,PF_E09_C
+120968249.52309999,Leisure & Culture,PF_E09_C
+140576.53399999999,Residential (Low Density),PF_E09_C
+8427509.393799998,Healthcare,PF_E09_C
+3141777.8959,Residential (High Density),PF_E09_C
+1692085.0800000003,Industrial & Storage,PF_E09_C
+4125167.7999,Civic & Institutional,PF_E09_C
+5614654.7541,Food & Drink,PF_E09_C
+4502722.3563,Retail & Commercial,PF_E09_C
+15826086.8227,Education,PF_E09_C
+1189152.6164,Major POI,PF_E09_C
+5881179.681999998,Office,PF_E09_C
+478519.93840000004,Non-Demand Generating,PF_E09_C
+278237644.15719986,Education,PF_E10_C
+159343705.80309996,Non-Demand Generating,PF_E10_C
+2863369826.914102,Leisure & Culture,PF_E10_C
+367313179.16159976,Residential (High Density),PF_E10_C
+1192196033.7777,Retail & Commercial,PF_E10_C
+574736470.706299,Office,PF_E10_C
+1186942131.1321,Major POI,PF_E10_C
+25494135.691499997,Residential (Low Density),PF_E10_C
+69571068.343,Unclassified,PF_E10_C
+439306813.89419997,Food & Drink,PF_E10_C
+4115824013.518677,Healthcare,PF_E10_C
+426805286.75330025,Industrial & Storage,PF_E10_C
+196837092.76979995,Civic & Institutional,PF_E10_C
+316494.0,Food & Drink,PF_F02_C
+201156.0,Industrial & Storage,PF_F02_C
+1279875.0,Education,PF_F02_C
+1291570.0,Non-Demand Generating,PF_F02_C
+951812.0,Civic & Institutional,PF_F02_C
+4377.0,Healthcare,PF_F02_C
+367730.0,Unclassified,PF_F02_C
+1203587.0,Leisure & Culture,PF_F02_C
+9531025.0,Office,PF_F02_C
+2716844.0,Residential (High Density),PF_F02_C
+185298.0,Retail & Commercial,PF_F02_C
+1207325.0,Food & Drink,PF_F04_C
+5075202.0,Leisure & Culture,PF_F04_C
+451658.0,Industrial & Storage,PF_F04_C
+3729344.0,Unclassified,PF_F04_C
+3568582.0,Office,PF_F04_C
+90964.0,Residential (Low Density),PF_F04_C
+129829.0,Healthcare,PF_F04_C
+6617512.0,Non-Demand Generating,PF_F04_C
+213276.0,Education,PF_F04_C
+32210142.0,Residential (High Density),PF_F04_C
+1770076.0,Retail & Commercial,PF_F04_C
+855815.0,Civic & Institutional,PF_F04_C
+42269.0,Residential (Low Density),PF_F05_C
+441810.0,Industrial & Storage,PF_F05_C
+6752764.0,Retail & Commercial,PF_F05_C
+61939126.0,Residential (High Density),PF_F05_C
+29674895.0,Leisure & Culture,PF_F05_C
+16355738.0,Office,PF_F05_C
+3330362.0,Food & Drink,PF_F05_C
+71823.0,Healthcare,PF_F05_C
+338377.0,Education,PF_F05_C
+10841289.0,Unclassified,PF_F05_C
+6848549.0,Non-Demand Generating,PF_F05_C
+12636466.0,Civic & Institutional,PF_F05_C
+734073.0,Unclassified,PF_F06_C
+407466.0,Industrial & Storage,PF_F06_C
+420035.0,Leisure & Culture,PF_F06_C
+3454321.0,Education,PF_F06_C
+6554777.0,Office,PF_F06_C
+14126927.0,Residential (High Density),PF_F06_C
+292815.0,Residential (Low Density),PF_F06_C
+444640.0,Retail & Commercial,PF_F06_C
+157096.0,Healthcare,PF_F06_C
+394601.0,Food & Drink,PF_F06_C
+150586.0,Non-Demand Generating,PF_F06_C
+213145.0,Civic & Institutional,PF_F06_C
+7841521.6687,Education,PF_F07_C
+1166304.0,Unclassified,PF_F07_C
+1337598.7546000003,Non-Demand Generating,PF_F07_C
+1342175.2153999999,Leisure & Culture,PF_F07_C
+1263120.7643000002,Food & Drink,PF_F07_C
+3463103.9875000003,Retail & Commercial,PF_F07_C
+2394804.4015,Healthcare,PF_F07_C
+22197911.743300002,Residential (High Density),PF_F07_C
+485786.7373,Residential (Low Density),PF_F07_C
+563476.3545,Industrial & Storage,PF_F07_C
+1233821.056,Office,PF_F07_C
+988950.6133000001,Civic & Institutional,PF_F07_C
+107020.0622,Residential (Low Density),PF_F08_C
+9715704.177399999,Residential (High Density),PF_F08_C
+59699708.152600005,Leisure & Culture,PF_F08_C
+4481767.5378,Civic & Institutional,PF_F08_C
+3524396.5405,Retail & Commercial,PF_F08_C
+662882.8804,Food & Drink,PF_F08_C
+915228.4861,Unclassified,PF_F08_C
+810852.5597,Industrial & Storage,PF_F08_C
+245729.0731,Non-Demand Generating,PF_F08_C
+4712543.059,Major POI,PF_F08_C
+5350606.485099999,Healthcare,PF_F08_C
+2606323.7100000004,Office,PF_F08_C
+4837486.0008,Education,PF_F08_C
+7682554.4028,Leisure & Culture,PF_F09_C
+148404.2041,Non-Demand Generating,PF_F09_C
+3267748.4903999995,Office,PF_F09_C
+3815753.9769999995,Food & Drink,PF_F09_C
+8857714.555399999,Retail & Commercial,PF_F09_C
+1030051.7534,Unclassified,PF_F09_C
+1333154.3631999998,Civic & Institutional,PF_F09_C
+4015806.3750999994,Healthcare,PF_F09_C
+1996431.6894999999,Industrial & Storage,PF_F09_C
+918587.9309,Education,PF_F09_C
+8265997.835399999,Residential (High Density),PF_F09_C
+138968.7485,Residential (Low Density),PF_F09_C
+1131027.5564,Non-Demand Generating,PF_F10_C
+4543173.092499999,Industrial & Storage,PF_F10_C
+1762986.8893,Education,PF_F10_C
+14091505.8655,Leisure & Culture,PF_F10_C
+6481600.787900001,Civic & Institutional,PF_F10_C
+15690720.016299998,Retail & Commercial,PF_F10_C
+7856839.707499999,Residential (High Density),PF_F10_C
+3696151.0376,Healthcare,PF_F10_C
+2942419.704,Food & Drink,PF_F10_C
+422590.71400000004,Unclassified,PF_F10_C
+4726245.503700001,Office,PF_F10_C
+223673.842,Residential (Low Density),PF_F10_C
+2787581.0025,Major POI,PF_F10_C
+1805188459.9462,Major POI,PF_F11_C
+153410568.77580005,Food & Drink,PF_F11_C
+158824369.15590012,Industrial & Storage,PF_F11_C
+1760670874.7564986,Healthcare,PF_F11_C
+454932476.8988999,Retail & Commercial,PF_F11_C
+155208215.42310014,Civic & Institutional,PF_F11_C
+3156035553.3259034,Leisure & Culture,PF_F11_C
+21788307.907799993,Unclassified,PF_F11_C
+11791486.477399997,Residential (Low Density),PF_F11_C
+164617177.21889994,Residential (High Density),PF_F11_C
+171157785.70659992,Education,PF_F11_C
+480706161.8372999,Non-Demand Generating,PF_F11_C
+280138301.3274996,Office,PF_F11_C
+282717.2624,Civic & Institutional,PF_G01_C
+641584.5977,Leisure & Culture,PF_G01_C
+527431.8814999999,Office,PF_G01_C
+167858.731,Industrial & Storage,PF_G01_C
+205309.0,Residential (Low Density),PF_G01_C
+864261.0,Unclassified,PF_G01_C
+827841.4789,Healthcare,PF_G01_C
+3496617.3947,Education,PF_G01_C
+220613.76069999998,Non-Demand Generating,PF_G01_C
+1039069.5375000001,Retail & Commercial,PF_G01_C
+214298.77360000001,Food & Drink,PF_G01_C
+8658221.5944,Residential (High Density),PF_G01_C
+186433.4454,Office,PF_G02_C
+39983.024699999994,Non-Demand Generating,PF_G02_C
+2498363.5714000007,Education,PF_G02_C
+619625.3695,Retail & Commercial,PF_G02_C
+157274.7887,Food & Drink,PF_G02_C
+2451198.0231,Residential (High Density),PF_G02_C
+385211.2483,Civic & Institutional,PF_G02_C
+86441.05339999999,Healthcare,PF_G02_C
+171122.82549999998,Industrial & Storage,PF_G02_C
+1275423.8229999999,Leisure & Culture,PF_G02_C
+127525.0,Unclassified,PF_G02_C
+189801.33839999998,Residential (Low Density),PF_G02_C
+172965.10909999997,Food & Drink,PF_G03_C
+219454.39320000002,Industrial & Storage,PF_G03_C
+955371.4723000001,Civic & Institutional,PF_G03_C
+5726.3948,Unclassified,PF_G03_C
+2853122.3896,Major POI,PF_G03_C
+25768.776599999997,Residential (Low Density),PF_G03_C
+209928.3417,Office,PF_G03_C
+828583.4942000001,Education,PF_G03_C
+66068.8182,Non-Demand Generating,PF_G03_C
+812265.4217999999,Retail & Commercial,PF_G03_C
+3688831.5856,Residential (High Density),PF_G03_C
+395788.60299999994,Healthcare,PF_G03_C
+7664262.7726,Leisure & Culture,PF_G03_C
+3872948.0950999996,Industrial & Storage,PF_G04_C
+1473739.3684999996,Civic & Institutional,PF_G04_C
+1608277.3546,Food & Drink,PF_G04_C
+1502661.9677999998,Healthcare,PF_G04_C
+6093260.803699999,Residential (High Density),PF_G04_C
+933402.3524,Education,PF_G04_C
+849304.0016999999,Non-Demand Generating,PF_G04_C
+1616274.9323000002,Office,PF_G04_C
+6915633.5276,Major POI,PF_G04_C
+355058.0054,Unclassified,PF_G04_C
+4206585.939499999,Retail & Commercial,PF_G04_C
+254523.1794,Residential (Low Density),PF_G04_C
+38821124.7956,Leisure & Culture,PF_G04_C
+241180464.238,Major POI,PF_G05_C
+141389539.4140001,Office,PF_G05_C
+79382180.20670001,Industrial & Storage,PF_G05_C
+84748942.34380001,Education,PF_G05_C
+221227831.8362,Retail & Commercial,PF_G05_C
+58802991.949799985,Civic & Institutional,PF_G05_C
+71975702.07519999,Food & Drink,PF_G05_C
+4110317396.028896,Leisure & Culture,PF_G05_C
+80641287.40919998,Residential (High Density),PF_G05_C
+7724067.000999999,Unclassified,PF_G05_C
+4593257.5192,Residential (Low Density),PF_G05_C
+14981809.5623,Non-Demand Generating,PF_G05_C
+352212374.6847999,Healthcare,PF_G05_C
+36369872.6125,Retail & Commercial,PF_J02_C
+4268080.1002,Non-Demand Generating,PF_J02_C
+6484517.8048,Unclassified,PF_J02_C
+19459861.059800003,Industrial & Storage,PF_J02_C
+68698492.78949998,Healthcare,PF_J02_C
+12131119.814100001,Food & Drink,PF_J02_C
+49575358.8134,Residential (High Density),PF_J02_C
+2338134.358,Residential (Low Density),PF_J02_C
+16782405.518200003,Office,PF_J02_C
+7190005.3385999985,Civic & Institutional,PF_J02_C
+29923609.7083,Major POI,PF_J02_C
+15454441.647400001,Education,PF_J02_C
+61603166.71530001,Leisure & Culture,PF_J02_C
+326150238.7541999,Education,PF_J03_C
+4746394340.471009,Healthcare,PF_J03_C
+2180788012.2447996,Major POI,PF_J03_C
+515106294.5693005,Office,PF_J03_C
+135033168.55560002,Unclassified,PF_J03_C
+277695918.5980001,Food & Drink,PF_J03_C
+24204103.804299995,Residential (Low Density),PF_J03_C
+5890898224.323706,Leisure & Culture,PF_J03_C
+488070337.8417993,Industrial & Storage,PF_J03_C
+1040196633.8196992,Retail & Commercial,PF_J03_C
+418330556.13019973,Residential (High Density),PF_J03_C
+115768532.35009997,Non-Demand Generating,PF_J03_C
+316826806.9077999,Civic & Institutional,PF_J03_C
+1490358.5218,Food & Drink,PF_K01_C
+720008.6247999999,Unclassified,PF_K01_C
+63944702.4657,Major POI,PF_K01_C
+1496729.3199999998,Industrial & Storage,PF_K01_C
+1921436.4931,Retail & Commercial,PF_K01_C
+1130615.9086,Education,PF_K01_C
+3465464.3737999992,Healthcare,PF_K01_C
+300384.6249,Non-Demand Generating,PF_K01_C
+8089671.543,Leisure & Culture,PF_K01_C
+8995884.506199999,Residential (High Density),PF_K01_C
+100728.57619999998,Residential (Low Density),PF_K01_C
+1854541.3399999999,Civic & Institutional,PF_K01_C
+11414941.971500002,Office,PF_K01_C
+46349.35339999999,Unclassified,PF_K02_1
+6301402.337999999,Leisure & Culture,PF_K02_1
+8625963.418100001,Healthcare,PF_K02_1
+2929761.3576000007,Retail & Commercial,PF_K02_1
+3729260.794,Residential (High Density),PF_K02_1
+1369889.2613,Civic & Institutional,PF_K02_1
+1005509.7185,Industrial & Storage,PF_K02_1
+161157.1108,Residential (Low Density),PF_K02_1
+183847.41200000004,Non-Demand Generating,PF_K02_1
+2867729.0019,Food & Drink,PF_K02_1
+1916566.2145,Education,PF_K02_1
+6775272.271600001,Office,PF_K02_1
+4873689.4059,Healthcare,PF_K03_1
+2083686.5259,Civic & Institutional,PF_K03_1
+84496.61499999999,Residential (Low Density),PF_K03_1
+4410055.941199999,Leisure & Culture,PF_K03_1
+2054774.6905,Food & Drink,PF_K03_1
+4087171.2329,Residential (High Density),PF_K03_1
+2168710.5719999997,Retail & Commercial,PF_K03_1
+433031.6969999999,Non-Demand Generating,PF_K03_1
+148358.8337,Unclassified,PF_K03_1
+914608.5829999999,Industrial & Storage,PF_K03_1
+3170635.9118,Education,PF_K03_1
+2469496.9936,Office,PF_K03_1
+9648813.7795,Education,PF_K04_1
+160303931.7942999,Healthcare,PF_K04_1
+13957053.990600001,Residential (High Density),PF_K04_1
+12290038.033699999,Food & Drink,PF_K04_1
+18629393.883099996,Office,PF_K04_1
+387252.83030000003,Unclassified,PF_K04_1
+3036980.5654999996,Major POI,PF_K04_1
+1214781.4623,Residential (Low Density),PF_K04_1
+17747712.0702,Retail & Commercial,PF_K04_1
+38092903.90499999,Leisure & Culture,PF_K04_1
+11392683.9824,Industrial & Storage,PF_K04_1
+1508786.6269,Non-Demand Generating,PF_K04_1
+4893871.7184,Civic & Institutional,PF_K04_1
+18932214.6818,Leisure & Culture,PF_K05_C
+4056343.4233,Industrial & Storage,PF_K05_C
+10994096.7654,Office,PF_K05_C
+17058004.4138,Residential (High Density),PF_K05_C
+27990596.254600003,Healthcare,PF_K05_C
+15868733.394499999,Food & Drink,PF_K05_C
+17369177.9989,Retail & Commercial,PF_K05_C
+2444912.246,Civic & Institutional,PF_K05_C
+1255791.9213,Major POI,PF_K05_C
+310775.3208,Residential (Low Density),PF_K05_C
+532414.7857,Unclassified,PF_K05_C
+6993510.3440999985,Education,PF_K05_C
+789941.0931999999,Non-Demand Generating,PF_K05_C
+6262447.783899999,Education,PF_K06_1
+1090157.0281,Civic & Institutional,PF_K06_1
+3145426.858,Major POI,PF_K06_1
+185268.24680000002,Residential (Low Density),PF_K06_1
+3237619.6614999995,Office,PF_K06_1
+100287.2563,Unclassified,PF_K06_1
+4807114.684399999,Residential (High Density),PF_K06_1
+1417896.2553,Industrial & Storage,PF_K06_1
+4974579.4406,Healthcare,PF_K06_1
+1555803.3421,Food & Drink,PF_K06_1
+301270.7971,Non-Demand Generating,PF_K06_1
+9967952.6506,Leisure & Culture,PF_K06_1
+3176147.0286,Retail & Commercial,PF_K06_1
+382592.0616,Unclassified,PF_K07_C
+10786633.356799997,Education,PF_K07_C
+9414365.2736,Industrial & Storage,PF_K07_C
+46786539.9624,Leisure & Culture,PF_K07_C
+19387764.457599994,Retail & Commercial,PF_K07_C
+29634383.7153,Residential (High Density),PF_K07_C
+782612577.9962004,Healthcare,PF_K07_C
+4507436.9445,Civic & Institutional,PF_K07_C
+13885936.903299998,Major POI,PF_K07_C
+28505767.272499993,Office,PF_K07_C
+1331559.0133999998,Residential (Low Density),PF_K07_C
+19769237.073599998,Food & Drink,PF_K07_C
+1812360.8986,Non-Demand Generating,PF_K07_C
+115945329.40760002,Major POI,PF_K08_C
+59379850.8786,Office,PF_K08_C
+74235787.39429997,Healthcare,PF_K08_C
+21975266.086900003,Industrial & Storage,PF_K08_C
+29461580.064700004,Civic & Institutional,PF_K08_C
+99734433.15990002,Retail & Commercial,PF_K08_C
+232741814.20769992,Leisure & Culture,PF_K08_C
+104230503.42599997,Residential (High Density),PF_K08_C
+4901234.226,Non-Demand Generating,PF_K08_C
+30994316.369099993,Education,PF_K08_C
+1558720.3589999997,Unclassified,PF_K08_C
+37353273.28040001,Food & Drink,PF_K08_C
+2275736.0297,Residential (Low Density),PF_K08_C
+4258284.9512,Education,PF_N01_C
+18322375.163399994,Office,PF_N01_C
+19085395.742700003,Residential (High Density),PF_N01_C
+675736.1142,Non-Demand Generating,PF_N01_C
+72548.686,Unclassified,PF_N01_C
+5770063.9423,Retail & Commercial,PF_N01_C
+703205.5869999999,Residential (Low Density),PF_N01_C
+2620202.3575,Civic & Institutional,PF_N01_C
+4580631.4645,Major POI,PF_N01_C
+4751206.987799999,Food & Drink,PF_N01_C
+11738226.700199995,Healthcare,PF_N01_C
+2853143.9173999997,Industrial & Storage,PF_N01_C
+56359769.636099994,Leisure & Culture,PF_N01_C
+2418357.7047,Non-Demand Generating,PF_N02_C
+4516058.8284,Civic & Institutional,PF_N02_C
+11046925.9866,Major POI,PF_N02_C
+85152911.5108,Food & Drink,PF_N02_C
+40082244.84739999,Healthcare,PF_N02_C
+2461628.5827,Residential (Low Density),PF_N02_C
+1580969.3403,Unclassified,PF_N02_C
+56957467.47530002,Office,PF_N02_C
+28072294.255600005,Industrial & Storage,PF_N02_C
+8201801.174699999,Residential (High Density),PF_N02_C
+259862289.07799995,Retail & Commercial,PF_N02_C
+73816404.3225,Leisure & Culture,PF_N02_C
+8114656.640299999,Education,PF_N02_C
+351602.7935,Unclassified,PF_N03_C
+12133972.2476,Leisure & Culture,PF_N03_C
+6035135.7436999995,Residential (High Density),PF_N03_C
+33738335.86829999,Office,PF_N03_C
+12080777.053800002,Healthcare,PF_N03_C
+1268633.254,Civic & Institutional,PF_N03_C
+2989371.8358,Major POI,PF_N03_C
+3761800.0637,Food & Drink,PF_N03_C
+7388405.543399998,Retail & Commercial,PF_N03_C
+3930427.3211,Industrial & Storage,PF_N03_C
+638342.3256,Residential (Low Density),PF_N03_C
+2753201.1059,Education,PF_N03_C
+783493.5170999999,Non-Demand Generating,PF_N03_C
+6784195.544699999,Residential (High Density),PF_N04_C
+2318910.0326,Civic & Institutional,PF_N04_C
+13599897.024700003,Healthcare,PF_N04_C
+14396630.1388,Office,PF_N04_C
+5471032.0364,Retail & Commercial,PF_N04_C
+1207462.0103,Major POI,PF_N04_C
+1283076072.0337,Leisure & Culture,PF_N04_C
+1647081.2140999998,Food & Drink,PF_N04_C
+270453.75139999995,Non-Demand Generating,PF_N04_C
+6561608.8566,Education,PF_N04_C
+409383.4087,Residential (Low Density),PF_N04_C
+307987.4707,Unclassified,PF_N04_C
+2464717.8219999997,Industrial & Storage,PF_N04_C
+10522067.458700003,Healthcare,PF_N06_C
+155871411.5938,Leisure & Culture,PF_N06_C
+3199859.9003,Civic & Institutional,PF_N06_C
+2584089.4729999998,Industrial & Storage,PF_N06_C
+16599656.023999998,Office,PF_N06_C
+680859.7306,Residential (Low Density),PF_N06_C
+15199886.176299999,Residential (High Density),PF_N06_C
+313681.57379999995,Unclassified,PF_N06_C
+11509827.506099999,Major POI,PF_N06_C
+4286518.6609,Retail & Commercial,PF_N06_C
+541564.1007,Non-Demand Generating,PF_N06_C
+1783621.2856,Food & Drink,PF_N06_C
+4828879.2902,Education,PF_N06_C
+10311471.755199999,Retail & Commercial,PF_N07_C
+511306.77780000004,Residential (Low Density),PF_N07_C
+2563616.5352,Education,PF_N07_C
+5871126.1994,Industrial & Storage,PF_N07_C
+2949211.7249000003,Civic & Institutional,PF_N07_C
+731213.2548000001,Non-Demand Generating,PF_N07_C
+37359279.53659999,Residential (High Density),PF_N07_C
+4554905.743500001,Food & Drink,PF_N07_C
+121221028.95069997,Leisure & Culture,PF_N07_C
+66850298.867800035,Healthcare,PF_N07_C
+1324584.0062,Major POI,PF_N07_C
+45150341.05120001,Office,PF_N07_C
+71149.379,Unclassified,PF_N07_C
+5767685.120399999,Food & Drink,PF_N08_C
+53225246.60880002,Healthcare,PF_N08_C
+11427677.4213,Retail & Commercial,PF_N08_C
+55938750.45149999,Leisure & Culture,PF_N08_C
+698975.3742999999,Residential (Low Density),PF_N08_C
+15865568.807899999,Office,PF_N08_C
+4261395.7183,Industrial & Storage,PF_N08_C
+17420898.538399998,Major POI,PF_N08_C
+185569.636,Unclassified,PF_N08_C
+2597329.0700000003,Civic & Institutional,PF_N08_C
+40095387.569299996,Residential (High Density),PF_N08_C
+610528.4079999999,Non-Demand Generating,PF_N08_C
+8983852.329200001,Education,PF_N08_C
+2227223.1323999995,Non-Demand Generating,PF_N09_C
+757078.9065,Residential (Low Density),PF_N09_C
+2741888.2469999995,Civic & Institutional,PF_N09_C
+6017536.7672,Food & Drink,PF_N09_C
+4969584.990999999,Education,PF_N09_C
+7297719.6859,Industrial & Storage,PF_N09_C
+12414694.7596,Leisure & Culture,PF_N09_C
+7922348.8029000005,Healthcare,PF_N09_C
+11989337.723299999,Retail & Commercial,PF_N09_C
+20395652.998,Office,PF_N09_C
+14955782.452099998,Major POI,PF_N09_C
+424194.5351,Unclassified,PF_N09_C
+23425906.126,Residential (High Density),PF_N09_C
+18308102.232,Residential (Low Density),PF_N10_C
+7555219568.025485,Leisure & Culture,PF_N10_C
+1105071218.8424997,Major POI,PF_N10_C
+70459509.8851,Unclassified,PF_N10_C
+435688259.8116999,Retail & Commercial,PF_N10_C
+121938851.91390006,Food & Drink,PF_N10_C
+296947724.2346999,Office,PF_N10_C
+207797498.52820006,Education,PF_N10_C
+131203071.54640009,Civic & Institutional,PF_N10_C
+60953124.03039998,Non-Demand Generating,PF_N10_C
+255023506.9997999,Industrial & Storage,PF_N10_C
+191847346.9941001,Residential (High Density),PF_N10_C
+3127221002.0541086,Healthcare,PF_N10_C
+3639048.5481,Non-Demand Generating,PF_N11_C
+56817160.0388,Retail & Commercial,PF_N11_C
+1624433.9685,Unclassified,PF_N11_C
+24811542.972999997,Industrial & Storage,PF_N11_C
+16211908.054299999,Residential (High Density),PF_N11_C
+31110921.6978,Major POI,PF_N11_C
+26366345.2724,Healthcare,PF_N11_C
+1942571.7969,Residential (Low Density),PF_N11_C
+82548316.80829999,Office,PF_N11_C
+18389735.6496,Food & Drink,PF_N11_C
+7783483.728999999,Civic & Institutional,PF_N11_C
+78468249.74939997,Leisure & Culture,PF_N11_C
+9702450.2932,Education,PF_N11_C
+281980671.39589995,Industrial & Storage,PF_N12_C
+249794738.06069997,Major POI,PF_N12_C
+142997184.4154001,Residential (High Density),PF_N12_C
+162408844.731,Education,PF_N12_C
+34487535.6,Non-Demand Generating,PF_N12_C
+77435808.7531,Food & Drink,PF_N12_C
+177721073.7316,Civic & Institutional,PF_N12_C
+313249370.9232999,Retail & Commercial,PF_N12_C
+11553389.0094,Residential (Low Density),PF_N12_C
+747537667.1370982,Healthcare,PF_N12_C
+33204360.317100003,Unclassified,PF_N12_C
+187954654.83449993,Office,PF_N12_C
+12063204664.133026,Leisure & Culture,PF_N12_C
+150148.0,Civic & Institutional,PF_A01_2
+220401.0,Industrial & Storage,PF_A01_2
+32245541.0,Office,PF_A01_2
+982299.0,Unclassified,PF_A01_2
+1277111.0,Retail & Commercial,PF_A01_2
+44692.0,Healthcare,PF_A01_2
+108054.0,Education,PF_A01_2
+4450509.0,Non-Demand Generating,PF_A01_2
+953626.0,Food & Drink,PF_A01_2
+7712668.0,Leisure & Culture,PF_A01_2
+2575416.0,Residential (High Density),PF_A01_2
+2426937.0,Non-Demand Generating,PF_A03_2
+911984.0,Retail & Commercial,PF_A03_2
+514277.0,Industrial & Storage,PF_A03_2
+16450167.0,Office,PF_A03_2
+1248542.0,Residential (Low Density),PF_A03_2
+3688366.0,Unclassified,PF_A03_2
+1007959.0,Civic & Institutional,PF_A03_2
+10711682.0,Leisure & Culture,PF_A03_2
+516116.0,Healthcare,PF_A03_2
+1011395.0,Education,PF_A03_2
+11842741.0,Residential (High Density),PF_A03_2
+2965489.0,Food & Drink,PF_A03_2
+3363145.0,Leisure & Culture,PF_B01_2
+5553032.0,Unclassified,PF_B01_2
+1653808.0,Food & Drink,PF_B01_2
+1664364.0,Industrial & Storage,PF_B01_2
+1268135.0,Retail & Commercial,PF_B01_2
+15462612.0,Office,PF_B01_2
+159444.0,Education,PF_B01_2
+719195.0,Civic & Institutional,PF_B01_2
+9998759.0,Non-Demand Generating,PF_B01_2
+13800.0,Residential (Low Density),PF_B01_2
+8236388.0,Residential (High Density),PF_B01_2
+2066.0,Healthcare,PF_B01_2
+1393720.0,Civic & Institutional,PF_B02_2
+1226.0,Healthcare,PF_B02_2
+9452513.0,Office,PF_B02_2
+1811324.0,Leisure & Culture,PF_B02_2
+2105996.0,Non-Demand Generating,PF_B02_2
+849208.0,Education,PF_B02_2
+42701.0,Retail & Commercial,PF_B02_2
+5862097.0,Residential (High Density),PF_B02_2
+6500.0,Residential (Low Density),PF_B02_2
+3023290.0,Unclassified,PF_B02_2
+306676.0,Food & Drink,PF_B02_2
+24159.0,Industrial & Storage,PF_B02_2
+11730243.830199998,Residential (High Density),PF_E06_C
+285683.14249999996,Food & Drink,PF_E06_C
+361751.08520000003,Residential (Low Density),PF_E06_C
+1279746.0,Unclassified,PF_E06_C
+2295350.1668000002,Retail & Commercial,PF_E06_C
+2104727.6309,Industrial & Storage,PF_E06_C
+3147601.141,Education,PF_E06_C
+656744.1874,Civic & Institutional,PF_E06_C
+1083132.1268000002,Leisure & Culture,PF_E06_C
+1698610.6413999998,Healthcare,PF_E06_C
+185638.6199,Non-Demand Generating,PF_E06_C
+1926881.0831,Office,PF_E06_C
+8611434.0,Residential (High Density),PF_C02_2
+359411.0,Industrial & Storage,PF_C02_2
+5829174.0,Non-Demand Generating,PF_C02_2
+595684.0,Civic & Institutional,PF_C02_2
+520058.0,Education,PF_C02_2
+12879723.0,Leisure & Culture,PF_C02_2
+1667519.0,Unclassified,PF_C02_2
+67434.0,Healthcare,PF_C02_2
+329104.0,Retail & Commercial,PF_C02_2
+16697.0,Residential (Low Density),PF_C02_2
+1379615.0,Food & Drink,PF_C02_2
+33738024.0,Office,PF_C02_2
+2384336.0,Unclassified,PF_C03_2
+10000.0,Civic & Institutional,PF_C03_2
+358163.0,Education,PF_C03_2
+1136.0,Residential (Low Density),PF_C03_2
+27642267.0,Office,PF_C03_2
+1258762.0,Leisure & Culture,PF_C03_2
+4186404.0,Non-Demand Generating,PF_C03_2
+444786.0,Residential (High Density),PF_C03_2
+167516.0,Retail & Commercial,PF_C03_2
+806657.0,Food & Drink,PF_C03_2
+171855.0,Industrial & Storage,PF_C03_2
+77579.0,Healthcare,PF_C03_2
+3619116.0516999997,Leisure & Culture,PF_C05_2
+1395025.9213999999,Industrial & Storage,PF_C05_2
+1821832.0846999998,Unclassified,PF_C05_2
+365705.23,Residential (Low Density),PF_C05_2
+12075231.805299997,Office,PF_C05_2
+5937225.321299999,Healthcare,PF_C05_2
+8101147.5622,Residential (High Density),PF_C05_2
+3287444.4794,Retail & Commercial,PF_C05_2
+2872588.1245999997,Food & Drink,PF_C05_2
+1822287.8649,Civic & Institutional,PF_C05_2
+2774079.3044000003,Education,PF_C05_2
+2134256.7295,Non-Demand Generating,PF_C05_2
+946028.4071,Leisure & Culture,PF_C06_2
+72107.3661,Civic & Institutional,PF_C06_2
+66520.902,Industrial & Storage,PF_C06_2
+58082.0044,Food & Drink,PF_C06_2
+1614.585,Residential (High Density),PF_C06_2
+13304.1804,Non-Demand Generating,PF_C06_2
+359643.4268,Healthcare,PF_C06_2
+13304.1804,Unclassified,PF_C06_2
+112192.12969999999,Office,PF_C06_2
+425130.99439999997,Retail & Commercial,PF_C06_2
+2407981.3051,Education,PF_C07_2
+1097498.0078999999,Non-Demand Generating,PF_C07_2
+1089252.8605,Unclassified,PF_C07_2
+193847.0751,Residential (Low Density),PF_C07_2
+7824687.9382,Office,PF_C07_2
+100530122.17569998,Retail & Commercial,PF_C07_2
+33393438.984500002,Residential (High Density),PF_C07_2
+13575602.902399998,Healthcare,PF_C07_2
+12958605.3905,Civic & Institutional,PF_C07_2
+8896309.530499998,Industrial & Storage,PF_C07_2
+42994245.769999996,Leisure & Culture,PF_C07_2
+27449258.1958,Major POI,PF_C07_2
+33543520.04219999,Food & Drink,PF_C07_2
+227312.0402,Industrial & Storage,PF_C08_2
+1433654.6049,Healthcare,PF_C08_2
+7104809.0701,Civic & Institutional,PF_C08_2
+14462343.7483,Food & Drink,PF_C08_2
+5689603.789799999,Retail & Commercial,PF_C08_2
+3362728.4711999996,Leisure & Culture,PF_C08_2
+4275367.2605,Office,PF_C08_2
+66284.0962,Residential (High Density),PF_C08_2
+1420168.0901,Non-Demand Generating,PF_C08_2
+4111.8098,Education,PF_C08_2
+13002328.3523,Major POI,PF_C08_2
+243802.335,Unclassified,PF_C09_2
+4693221.8585,Leisure & Culture,PF_C09_2
+1257729.4233,Industrial & Storage,PF_C09_2
+405336.1823,Education,PF_C09_2
+2216157.8432,Healthcare,PF_C09_2
+5764875.742500001,Office,PF_C09_2
+3794586.9031,Food & Drink,PF_C09_2
+234287.0474,Residential (Low Density),PF_C09_2
+1412740.3472,Major POI,PF_C09_2
+2923464.4760999996,Retail & Commercial,PF_C09_2
+3132241.0804999997,Civic & Institutional,PF_C09_2
+429673.3602,Non-Demand Generating,PF_C09_2
+2535619.6312999995,Residential (High Density),PF_C09_2
+2074451.0997,Healthcare,PF_C10_2
+339956.2537,Residential (High Density),PF_C10_2
+104646.63579999999,Residential (Low Density),PF_C10_2
+66531838.1224,Food & Drink,PF_C10_2
+35063145.9164,Unclassified,PF_C10_2
+5857768.199499999,Civic & Institutional,PF_C10_2
+8261540.8197,Office,PF_C10_2
+2189635.5936,Industrial & Storage,PF_C10_2
+1025692.0310000001,Education,PF_C10_2
+4422951.0934,Leisure & Culture,PF_C10_2
+7739071.8776,Non-Demand Generating,PF_C10_2
+14850145.537499998,Retail & Commercial,PF_C10_2
+32544823.872399997,Major POI,PF_C10_2
+890599.1442999999,Civic & Institutional,PF_C11_2
+1773978.0786999997,Education,PF_C11_2
+2614307.8781,Retail & Commercial,PF_C11_2
+16345067.231800001,Residential (High Density),PF_C11_2
+1951592.3095,Healthcare,PF_C11_2
+1242151.7397,Industrial & Storage,PF_C11_2
+5374727.423099999,Leisure & Culture,PF_C11_2
+17208106.9993,Major POI,PF_C11_2
+390045.8255,Unclassified,PF_C11_2
+239647.4696,Residential (Low Density),PF_C11_2
+1729938.7023999996,Office,PF_C11_2
+3181485.0705000004,Food & Drink,PF_C11_2
+650118.3771,Non-Demand Generating,PF_C11_2
+3087291.0341,Education,PF_C14_2
+140468.895,Unclassified,PF_C14_2
+2720478.8499,Industrial & Storage,PF_C14_2
+665435.0619,Non-Demand Generating,PF_C14_2
+5048150.6970999995,Healthcare,PF_C14_2
+6828133.7845,Residential (High Density),PF_C14_2
+3137386.2247,Civic & Institutional,PF_C14_2
+3613602.6885000006,Retail & Commercial,PF_C14_2
+117606.3714,Residential (Low Density),PF_C14_2
+12028970.403099999,Leisure & Culture,PF_C14_2
+6651336.727000001,Office,PF_C14_2
+2401372.2705,Food & Drink,PF_C14_2
+28833.0,Education,PF_D02_2
+935220.0,Non-Demand Generating,PF_D02_2
+10899123.0,Office,PF_D02_2
+5266555.0,Residential (High Density),PF_D02_2
+44899.0,Industrial & Storage,PF_D02_2
+40863.0,Food & Drink,PF_D02_2
+62394.0,Unclassified,PF_D02_2
+9498.0,Retail & Commercial,PF_D02_2
+4646847.0,Leisure & Culture,PF_D02_2
+11717.0,Civic & Institutional,PF_D02_2
+384889.0,Education,PF_F03_1
+702221.0,Industrial & Storage,PF_F03_1
+15467515.0,Office,PF_F03_1
+3758846.0,Non-Demand Generating,PF_F03_1
+233149.0,Civic & Institutional,PF_F03_1
+2849337.0,Residential (High Density),PF_F03_1
+18818.0,Healthcare,PF_F03_1
+625968.0,Food & Drink,PF_F03_1
+695565.0,Unclassified,PF_F03_1
+8886757.0,Leisure & Culture,PF_F03_1
+821665.0,Retail & Commercial,PF_F03_1
+4415201.0854,Retail & Commercial,PF_D11_2
+22301681.354400005,Healthcare,PF_D11_2
+1166419.2596,Unclassified,PF_D11_2
+2347154.5062,Residential (High Density),PF_D11_2
+171307.4685,Residential (Low Density),PF_D11_2
+7667147.497799999,Industrial & Storage,PF_D11_2
+978395.4543999999,Office,PF_D11_2
+1094860.8523999997,Education,PF_D11_2
+1284348.548,Non-Demand Generating,PF_D11_2
+1001462.4920999999,Civic & Institutional,PF_D11_2
+1075453.5407,Food & Drink,PF_D11_2
+3684515.2616999997,Leisure & Culture,PF_D11_2
+690475.2999,Food & Drink,PF_E07_2
+3971952.3619000004,Healthcare,PF_E07_2
+4132261.21,Major POI,PF_E07_2
+9139572.726299997,Leisure & Culture,PF_E07_2
+1255535.3005000001,Office,PF_E07_2
+169351.1004,Non-Demand Generating,PF_E07_2
+927971.3293999999,Education,PF_E07_2
+392500.29480000003,Unclassified,PF_E07_2
+3644339.7606999995,Retail & Commercial,PF_E07_2
+1251384.6095999999,Civic & Institutional,PF_E07_2
+140828.1312,Residential (Low Density),PF_E07_2
+3344250.8043,Residential (High Density),PF_E07_2
+1559662.9940000002,Industrial & Storage,PF_E07_2
+228905.09740000003,Residential (Low Density),PF_E08_2
+10909707.7894,Office,PF_E08_2
+43930629.7227,Retail & Commercial,PF_E08_2
+14732485.346599998,Healthcare,PF_E08_2
+3801002.1875,Education,PF_E08_2
+29869058.2631,Major POI,PF_E08_2
+1932432.2030999998,Non-Demand Generating,PF_E08_2
+11111154.177899998,Industrial & Storage,PF_E08_2
+263478.74419999996,Unclassified,PF_E08_2
+16910173.0112,Food & Drink,PF_E08_2
+7840640.038,Residential (High Density),PF_E08_2
+2681438.1846,Civic & Institutional,PF_E08_2
+29601317.014499996,Leisure & Culture,PF_E08_2
+46349.35339999999,Unclassified,PF_K02_2
+6301402.337999999,Leisure & Culture,PF_K02_2
+8625963.418100001,Healthcare,PF_K02_2
+2929761.3576000007,Retail & Commercial,PF_K02_2
+3729260.794,Residential (High Density),PF_K02_2
+1369889.2613,Civic & Institutional,PF_K02_2
+1005509.7185,Industrial & Storage,PF_K02_2
+161157.1108,Residential (Low Density),PF_K02_2
+183847.41200000004,Non-Demand Generating,PF_K02_2
+2867729.0019,Food & Drink,PF_K02_2
+1916566.2145,Education,PF_K02_2
+6775272.271600001,Office,PF_K02_2
+4873689.4059,Healthcare,PF_K03_2
+2083686.5259,Civic & Institutional,PF_K03_2
+84496.61499999999,Residential (Low Density),PF_K03_2
+4410055.941199999,Leisure & Culture,PF_K03_2
+2054774.6905,Food & Drink,PF_K03_2
+4087171.2329,Residential (High Density),PF_K03_2
+2168710.5719999997,Retail & Commercial,PF_K03_2
+433031.6969999999,Non-Demand Generating,PF_K03_2
+148358.8337,Unclassified,PF_K03_2
+914608.5829999999,Industrial & Storage,PF_K03_2
+3170635.9118,Education,PF_K03_2
+2469496.9936,Office,PF_K03_2
+9648813.7795,Education,PF_K04_2
+160303931.7942999,Healthcare,PF_K04_2
+13957053.990600001,Residential (High Density),PF_K04_2
+12290038.033699999,Food & Drink,PF_K04_2
+18629393.883099996,Office,PF_K04_2
+387252.83030000003,Unclassified,PF_K04_2
+3036980.5654999996,Major POI,PF_K04_2
+1214781.4623,Residential (Low Density),PF_K04_2
+17747712.0702,Retail & Commercial,PF_K04_2
+38092903.90499999,Leisure & Culture,PF_K04_2
+11392683.9824,Industrial & Storage,PF_K04_2
+1508786.6269,Non-Demand Generating,PF_K04_2
+4893871.7184,Civic & Institutional,PF_K04_2
+6262447.783899999,Education,PF_K06_2
+1090157.0281,Civic & Institutional,PF_K06_2
+3145426.858,Major POI,PF_K06_2
+185268.24680000002,Residential (Low Density),PF_K06_2
+3237619.6614999995,Office,PF_K06_2
+100287.2563,Unclassified,PF_K06_2
+4807114.684399999,Residential (High Density),PF_K06_2
+1417896.2553,Industrial & Storage,PF_K06_2
+4974579.4406,Healthcare,PF_K06_2
+1555803.3421,Food & Drink,PF_K06_2
+301270.7971,Non-Demand Generating,PF_K06_2
+9967952.6506,Leisure & Culture,PF_K06_2
+3176147.0286,Retail & Commercial,PF_K06_2
+150148.0,Civic & Institutional,PF_C01_C
+220401.0,Industrial & Storage,PF_C01_C
+32245541.0,Office,PF_C01_C
+982299.0,Unclassified,PF_C01_C
+1277111.0,Retail & Commercial,PF_C01_C
+44692.0,Healthcare,PF_C01_C
+108054.0,Education,PF_C01_C
+4450509.0,Non-Demand Generating,PF_C01_C
+953626.0,Food & Drink,PF_C01_C
+7712668.0,Leisure & Culture,PF_C01_C
+2575416.0,Residential (High Density),PF_C01_C
+3363145.0,Leisure & Culture,PF_F01_C
+5553032.0,Unclassified,PF_F01_C
+1653808.0,Food & Drink,PF_F01_C
+1664364.0,Industrial & Storage,PF_F01_C
+1268135.0,Retail & Commercial,PF_F01_C
+15462612.0,Office,PF_F01_C
+159444.0,Education,PF_F01_C
+719195.0,Civic & Institutional,PF_F01_C
+9998759.0,Non-Demand Generating,PF_F01_C
+13800.0,Residential (Low Density),PF_F01_C
+8236388.0,Residential (High Density),PF_F01_C
+2066.0,Healthcare,PF_F01_C
+384889.0,Education,PF_F03_2
+702221.0,Industrial & Storage,PF_F03_2
+15467515.0,Office,PF_F03_2
+3758846.0,Non-Demand Generating,PF_F03_2
+233149.0,Civic & Institutional,PF_F03_2
+2849337.0,Residential (High Density),PF_F03_2
+18818.0,Healthcare,PF_F03_2
+625968.0,Food & Drink,PF_F03_2
+695565.0,Unclassified,PF_F03_2
+8886757.0,Leisure & Culture,PF_F03_2
+821665.0,Retail & Commercial,PF_F03_2
